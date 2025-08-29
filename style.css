@@ -1,0 +1,40 @@
+header {
+    text-align: center;
+}
+
+button {
+
+    background-color: rgb(85, 77, 77);
+    border-radius: 50px;
+    border: none;
+    font-size: 16px;
+    color: white;
+
+}
+
+p {
+    text-align: justify;
+}
+
+#datos-libro {
+    padding-left: 5%;
+}
+
+#contenedor {
+    display: flex;
+}
+
+#descripcion-libro {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+
+#contenido-parrafo {
+    display: flex;
+    text-align: justify;
+}
+
+#cont-parr {
+    margin-right: 5%;
+}
